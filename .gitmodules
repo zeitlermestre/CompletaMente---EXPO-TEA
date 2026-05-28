@@ -1,0 +1,7 @@
+# Submódulos do projeto
+# Adicione submódulos abaixo conforme necessário
+#
+# Exemplo:
+# [submodule "nome-do-submodulo"]
+#     path = caminho/do/submodulo
+#     url = https://github.com/usuario/repo.git

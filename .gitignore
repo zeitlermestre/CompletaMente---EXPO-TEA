@@ -1,0 +1,32 @@
+# Temporários — ignora conteúdo mas mantém a pasta
+tmp/*
+!tmp/.gitkeep
+
+# Logs e cache
+*.log
+*.cache
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente e segredos reais (NUNCA commitar)
+.env
+.env.local
+.env.*.local
+secrets/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
